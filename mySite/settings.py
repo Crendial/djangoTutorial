@@ -111,7 +111,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = "en-us"
 
-TIME_ZONE = "Europe/Rome"
+TIME_ZONE = "Europe/Helsinki"
 
 USE_I18N = True
 
@@ -137,4 +137,3 @@ INTERNAL_IPS = [
     "127.0.0.1",
     "192.168.1.218",
 ]
-
